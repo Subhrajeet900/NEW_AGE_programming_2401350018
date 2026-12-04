@@ -2,10 +2,10 @@ data class Product(val name: String, val price: Double)
 
 fun main() {
     val products = listOf(
-        Product("Pen", 20.0),
-        Product("Book", 150.0),
-        Product("Bag", 600.0),
-        Product("Bottle", 120.0)
+        Product("camera", 20.0),
+        Product("phone", 150.0),
+        Product("belt", 600.0),
+        Product("shirt", 120.0)
     )
 
     val costlyNames = products.filter { it.price > 100 }.map { it.name }
